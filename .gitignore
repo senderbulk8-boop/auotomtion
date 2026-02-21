@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.venv/
+venv/
+
+# Environment
+.env
+
+# Output artifacts
+output/
+!output/.gitkeep
+!output/datasets/.gitkeep
+
+# OS/IDE
+.DS_Store
+.vscode/
+.idea/
